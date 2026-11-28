@@ -114,6 +114,86 @@ python3 kennelconnection_agent.py tools     # list Cotlet.dev tools
 python3 kennelconnection_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Kennel Connection
+
+These are real jobs Kennel Connection users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Kennel Connection account.
+
+### Vaccinations and packages
+
+#### Can ChatGPT or Claude handle expired and expiring vaccinations in Kennel Connection for me?
+
+Yes. Kennel Connection has an Expired Vaccination Report under Reports. With Cotlet, your agent runs it for pets booked in the next 14 days and drafts a reminder for each owner with the vaccine and the date. Nothing is sent until you say yes.
+
+Ask your agent: "Run the expired vaccination report for pets booked in the next 14 days and draft a reminder for each owner with the vaccine and the date. Send nothing yet."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every morning from n8n, Make or Zapier to post the list to Slack.
+
+#### Can ChatGPT or Claude handle daycare packages left and expiring in Kennel Connection for me?
+
+Yes. Kennel Connection has Daycare Package Reports under Reports. With Cotlet, your agent lists clients with two days or fewer left or an expiry this month, adds the last visit and drafts a renewal message for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Kennel Connection clients whose daycare package has two days or fewer left or expires this month, with the last visit, and draft a renewal message for each."
+
+As an API endpoint: Yes. Save the package check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email the list to the front desk.
+
+### Daily care lists
+
+#### Can ChatGPT or Claude handle report cards for tonight in Kennel Connection for me?
+
+Yes. Kennel Connection can send report cards in bulk on its own. With Cotlet, your agent reads today's boarding and daycare pets, checks which have no report card yet and lists them, so staff know who is still due one before pickup.
+
+Ask your agent: "List the boarding and daycare pets here today that have no report card yet, so staff know who is still due one before pickup."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every afternoon from n8n, Make or Zapier to email staff the list.
+
+#### Can ChatGPT or Claude handle the feeding and medication list for tomorrow in Kennel Connection for me?
+
+Yes. Kennel Connection has feeding, medication and exercise reports under Reports. With Cotlet, your agent reads tomorrow's boarders and puts feeding notes, medications and extra meals into one printable list, grouped by run.
+
+Ask your agent: "Show tomorrow's Kennel Connection boarders with their feeding notes, medications and extra meals, grouped by run, as one printable list."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier to email the kennel staff.
+
+### Deposits and occupancy
+
+#### Can ChatGPT or Claude handle deposits and refunds that do not add up in Kennel Connection for me?
+
+Yes. Kennel Connection has a Receipts Report under Reports. With Cotlet, your agent compares last month's deposits received with deposits applied to invoices and refunds, and lists clients with a deposit never applied or a refund that does not match. It only reads.
+
+Ask your agent: "Compare last month's Kennel Connection deposits received with deposits applied to invoices and refunds, and list clients with a deposit never applied or a refund that does not match."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+#### Can ChatGPT or Claude handle occupancy by run for the holiday peak in Kennel Connection for me?
+
+Yes. Kennel Connection has occupancy reports under Boarding. With Cotlet, your agent reads them for the dates you give and shows occupancy by run size, which runs are free and which days are full, compared with last year. It only reads.
+
+Ask your agent: "For the dates I give, show Kennel Connection occupancy by run size, which runs are free and which days are full, compared with last year."
+
+### Texts, data and grooming
+
+#### Can ChatGPT or Claude handle texting the clients who match a filter in Kennel Connection for me?
+
+Partly. Kennel Connection's Mass SMS can already filter clients. With Cotlet, your agent finds the clients with a boarding booking over the holiday and no deposit yet, drafts the text and shows you the names first. Cotlet does not send texts itself, and nothing is sent until you say yes.
+
+Ask your agent: "Prepare a text to every Kennel Connection client with a boarding booking over Thanksgiving and no deposit yet. Show me the names before anything is sent."
+
+#### Can ChatGPT or Claude handle exporting all my clients and pets in Kennel Connection for me?
+
+Partly. Kennel Connection's SaaS agreement allows one standard data export per quarter, on written request. With Cotlet, your agent collects clients, pets, vaccinations, notes and visit history from the reports your login opens into one sheet you keep. It covers what those reports show.
+
+Ask your agent: "Collect Kennel Connection clients, pets, vaccinations, notes and visit history from the reports into one sheet I can keep."
+
+As an API endpoint: Yes. Save the collection as an endpoint in Cotlet that returns clients, pets and vaccinations as JSON, and send it to Google Sheets monthly from n8n or Make.
+
+#### Can ChatGPT or Claude handle grooming clients due for rebooking in Kennel Connection for me?
+
+Yes. Kennel Connection's Grooming Module keeps recurring grooms on a 4, 6, 8 or 12 week schedule. With Cotlet, your agent lists the clients whose next appointment is not booked, with their groomer and last visit, and drafts a rebooking message. Nothing is sent until you say yes.
+
+Ask your agent: "List Kennel Connection grooming clients on a 4, 6, 8 or 12 week schedule whose next appointment is not booked, with groomer and last visit."
+
+As an API endpoint: Yes. Save the rebooking list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to send it to your groomers.
+
 ## Questions from Kennel Connection users
 
 **Does Kennel Connection have an API?**
