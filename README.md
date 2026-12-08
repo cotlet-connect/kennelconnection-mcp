@@ -174,7 +174,7 @@ Ask your agent: "For the dates I give, show Kennel Connection occupancy by run s
 
 #### Can ChatGPT or Claude handle texting the clients who match a filter in Kennel Connection for me?
 
-Partly. Kennel Connection's Mass SMS can already filter clients. With Cotlet, your agent finds the clients with a boarding booking over the holiday and no deposit yet, drafts the text and shows you the names first. Cotlet does not send texts itself, and nothing is sent until you say yes.
+Yes. Kennel Connection's Mass SMS can already filter clients. With Cotlet, your agent finds the clients with a boarding booking over the holiday and no deposit yet, sets that filter in Mass SMS and sends them the text. Nothing is sent until you say yes. After that Cotlet does the whole send.
 
 Ask your agent: "Prepare a text to every Kennel Connection client with a boarding booking over Thanksgiving and no deposit yet. Show me the names before anything is sent."
 
